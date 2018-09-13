@@ -1,6 +1,4 @@
-# RPC Methods
-
-The following functions are available via the RPC
+The following methods are available via the RPC interface:
 
 ## queryInstances()
 
