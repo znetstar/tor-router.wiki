@@ -1,1 +1,1 @@
-Welcome to the tor-router wiki!
+This wiki contains detailed instructions and examples on using Tor Router. 
